@@ -12,10 +12,6 @@ A moving planner that estimates boxes, supply costs, truck size and packing time
 
 Before these, I taught myself Luau and built Roblox games that passed 680,000 total visits.
 
-## How I build
-
-I build with Claude as an AI pair programmer. I decide what the product does, who it's for, and what gets cut after testing.
-
 ## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/danielawotoye)
